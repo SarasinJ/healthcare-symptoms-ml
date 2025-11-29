@@ -1,0 +1,14 @@
+# Data artifacts
+/data/raw/
+/data/processed/
+
+# Notebooks
+notebooks/*.ipynb
+
+# IDE / OS files
+.DS_Store
+.vscode/
+__pycache__/
+# pixi environments
+.pixi/*
+!.pixi/config.toml

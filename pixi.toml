@@ -1,0 +1,12 @@
+[workspace]
+authors = ["Joshua Sarasin <sarasinjj17@gmail.com>"]
+channels = ["conda-forge", "https://conda.modular.com/max-nightly/"]
+name = "healthcare-symptoms-ml"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+mojo = ">=0.26.1.0.dev2025112805,<0.27"
+python = ">=3.14.0,<3.15"
